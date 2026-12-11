@@ -1,0 +1,25 @@
+{
+  "name": "codespace-fetch-browser",
+  "displayName": "Codespace Fetch Browser",
+  "description": "Portless internal proxy browser powered by Node.js fetch inside Codespaces",
+  "version": "1.0.0",
+  "publisher": "local-dev",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:fetchBrowser.open"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "fetchBrowser.open",
+        "title": "Fetch Browser: Open URL"
+      }
+    ]
+  }
+}
