@@ -1,0 +1,12 @@
+{
+  "name": "Codespace Fetch Browser",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "postCreateCommand": "mkdir -p ~/.vscode-remote/extensions/codespace-fetch-browser-1.0.0 && cp package.json extension.js ~/.vscode-remote/extensions/codespace-fetch-browser-1.0.0/",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "workbench.editor.enablePreview": false
+      }
+    }
+  }
+}
